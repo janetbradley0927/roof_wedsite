@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="overcastSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9ca3af"/><stop offset="100%" stop-color="#d1d5db"/></linearGradient>
+    <linearGradient id="flatOldRoof" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#78716c"/><stop offset="100%" stop-color="#57534e"/></linearGradient>
+  </defs>
+  <!-- Overcast sky -->
+  <rect width="600" height="400" fill="url(#overcastSky)"/>
+  <!-- Heavy clouds -->
+  <ellipse cx="100" cy="60" rx="110" ry="40" fill="#6b7280" opacity="0.7"/>
+  <ellipse cx="300" cy="45" rx="140" ry="45" fill="#6b7280" opacity="0.65"/>
+  <ellipse cx="500" cy="65" rx="120" ry="42" fill="#6b7280" opacity="0.7"/>
+  <!-- Commercial flat roof building -->
+  <rect x="30" y="200" width="540" height="200" fill="#a8a29e"/>
+  <!-- Flat roof surface (old, cracked) -->
+  <rect x="30" y="160" width="540" height="45" fill="url(#flatOldRoof)"/>
+  <!-- Crack lines on flat roof -->
+  <line x1="80" y1="165" x2="95" y2="200" stroke="#292524" stroke-width="2.5" opacity="0.8"/>
+  <line x1="95" y1="200" x2="85" y2="205" stroke="#292524" stroke-width="2" opacity="0.8"/>
+  <line x1="200" y1="162" x2="210" y2="200" stroke="#292524" stroke-width="2" opacity="0.7"/>
+  <line x1="350" y1="163" x2="365" y2="200" stroke="#292524" stroke-width="2.5" opacity="0.8"/>
+  <line x1="365" y1="200" x2="355" y2="205" stroke="#292524" stroke-width="2" opacity="0.7"/>
+  <line x1="480" y1="165" x2="490" y2="200" stroke="#292524" stroke-width="2" opacity="0.7"/>
+  <!-- Pooling water (puddles) -->
+  <ellipse cx="150" cy="185" rx="40" ry="10" fill="#60a5fa" opacity="0.45"/>
+  <ellipse cx="380" cy="178" rx="50" ry="12" fill="#60a5fa" opacity="0.4"/>
+  <ellipse cx="500" cy="188" rx="30" ry="8" fill="#60a5fa" opacity="0.4"/>
+  <!-- Blistering/bubbles on roof -->
+  <ellipse cx="250" cy="175" rx="18" ry="8" fill="#8a7a6a" opacity="0.7"/>
+  <ellipse cx="430" cy="182" rx="14" ry="6" fill="#8a7a6a" opacity="0.65"/>
+  <!-- HVAC unit (old) -->
+  <rect x="420" y="140" width="80" height="50" fill="#6b7280" stroke="#4b5563" stroke-width="2"/>
+  <rect x="430" y="130" width="60" height="15" fill="#9ca3af"/>
+  <!-- Parapet wall (crumbling) -->
+  <rect x="30" y="155" width="540" height="12" fill="#9ca3af"/>
+  <rect x="30" y="155" width="540" height="12" fill="none" stroke="#78716c" stroke-width="1"/>
+  <!-- Stain streaks down wall -->
+  <line x1="150" y1="200" x2="145" y2="280" stroke="#7a9ab0" stroke-width="3" opacity="0.3"/>
+  <line x1="300" y1="200" x2="295" y2="300" stroke="#7a9ab0" stroke-width="3" opacity="0.3"/>
+  <line x1="450" y1="200" x2="445" y2="270" stroke="#7a9ab0" stroke-width="3" opacity="0.3"/>
+  <!-- Windows (commercial) -->
+  <rect x="60" y="230" width="100" height="60" fill="#93c5fd" stroke="#57534e" stroke-width="2" opacity="0.8"/>
+  <rect x="200" y="230" width="100" height="60" fill="#93c5fd" stroke="#57534e" stroke-width="2" opacity="0.8"/>
+  <rect x="340" y="230" width="100" height="60" fill="#93c5fd" stroke="#57534e" stroke-width="2" opacity="0.8"/>
+  <rect x="480" y="230" width="80" height="60" fill="#93c5fd" stroke="#57534e" stroke-width="2" opacity="0.8"/>
+  <!-- Label -->
+  <rect x="0" y="360" width="600" height="40" fill="#1a0f08" opacity="0.8"/>
+  <text x="300" y="386" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#fca5a5" text-anchor="middle">⚠ Flat Roof — Cracks, Pooling Water, Blistering Membrane</text>
+</svg>

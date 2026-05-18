@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#87ceeb"/><stop offset="100%" stop-color="#b0d8f0"/></linearGradient>
+    <linearGradient id="newRoof" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2c3e50"/><stop offset="100%" stop-color="#1a252f"/></linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="600" height="400" fill="url(#sky2)"/>
+  <!-- Sun -->
+  <circle cx="500" cy="70" r="45" fill="#FFD700" opacity="0.85"/>
+  <circle cx="500" cy="70" r="35" fill="#FFF176" opacity="0.9"/>
+  <!-- Clouds -->
+  <ellipse cx="130" cy="55" rx="65" ry="25" fill="white" opacity="0.9"/>
+  <ellipse cx="165" cy="45" rx="45" ry="20" fill="white" opacity="0.85"/>
+  <!-- House wall (clean) -->
+  <rect x="100" y="220" width="400" height="180" fill="#e8dcc8"/>
+  <!-- Clean brick lines -->
+  <line x1="100" y1="240" x2="500" y2="240" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="260" x2="500" y2="260" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="280" x2="500" y2="280" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="300" x2="500" y2="300" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="320" x2="500" y2="320" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="340" x2="500" y2="340" stroke="#c8b89a" stroke-width="1" opacity="0.6"/>
+  <!-- New roof -->
+  <polygon points="60,220 300,80 540,220" fill="url(#newRoof)"/>
+  <!-- Clean shingle rows -->
+  <line x1="60" y1="200" x2="540" y2="200" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <line x1="70" y1="180" x2="530" y2="180" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <line x1="90" y1="160" x2="510" y2="160" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <line x1="120" y1="140" x2="480" y2="140" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <line x1="160" y1="120" x2="440" y2="120" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <line x1="210" y1="100" x2="390" y2="100" stroke="#0f1923" stroke-width="2.5" opacity="0.7"/>
+  <!-- Shingle vertical cuts (uniform) -->
+  <line x1="150" y1="220" x2="210" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <line x1="210" y1="220" x2="255" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <line x1="270" y1="220" x2="285" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <line x1="330" y1="220" x2="315" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <line x1="390" y1="220" x2="345" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <line x1="450" y1="220" x2="390" y2="80" stroke="#0f1923" stroke-width="1" opacity="0.4"/>
+  <!-- Ridge cap (orange accent) -->
+  <line x1="280" y1="82" x2="320" y2="82" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  <!-- New gutter (straight, clean) -->
+  <rect x="58" y="218" width="484" height="8" rx="3" fill="#94a3b8"/>
+  <!-- Window (clean) -->
+  <rect x="220" y="260" width="80" height="70" fill="#87ceeb" stroke="#4a3728" stroke-width="3"/>
+  <line x1="260" y1="260" x2="260" y2="330" stroke="#4a3728" stroke-width="2"/>
+  <line x1="220" y1="295" x2="300" y2="295" stroke="#4a3728" stroke-width="2"/>
+  <!-- Door (fresh paint) -->
+  <rect x="360" y="280" width="70" height="120" fill="#1a3a5c" stroke="#4a3728" stroke-width="3"/>
+  <circle cx="420" cy="340" r="5" fill="#f97316"/>
+  <!-- Checkmark badge -->
+  <circle cx="540" cy="100" r="28" fill="#22c55e" opacity="0.95"/>
+  <polyline points="528,100 537,110 555,90" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Label -->
+  <rect x="0" y="360" width="600" height="40" fill="#14532d" opacity="0.8"/>
+  <text x="300" y="386" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#86efac" text-anchor="middle">✓ Repaired — New Shingles, Clean Gutters, Fresh Look</text>
+</svg>
